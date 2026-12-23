@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GeminiWings</string>
+    <string name="tile_label">GeminiWings</string>
+    <string name="accessibility_service_description">Allows GeminiWings to read on-screen elements, capture screenshots on demand, and perform taps, swipes, and text input guided by your voice commands. Includes a floating STOP button and confirmation prompts for sensitive actions.</string>
+</resources>
